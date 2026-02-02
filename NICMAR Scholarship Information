@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="NICMAR Scholarships 2026-27 explained simply for students.">
+<title>NICMAR Scholarships 2026–27</title>
+
+<style>
+*{box-sizing:border-box;}
+body{
+  margin:0;
+  font-family:Segoe UI, Arial, sans-serif;
+  background:linear-gradient(180deg,#e3f2fd,#ffffff);
+  color:#222;
+}
+
+/* HEADER */
+header{
+  background:linear-gradient(120deg,#0d47a1,#1976d2,#42a5f5);
+  color:white;
+  padding:26px 16px;
+  text-align:center;
+}
+header h1{
+  margin:0;
+  font-size:26px;
+}
+header p{
+  margin-top:8px;
+  font-size:15px;
+}
+
+/* SECTION */
+section{
+  padding:16px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:18px;
+  padding:18px;
+  margin-bottom:20px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.12);
+}
+.card h2{
+  margin-top:0;
+  color:#0d47a1;
+  font-size:20px;
+}
+
+/* HIGHLIGHT */
+.highlight{
+  background:linear-gradient(120deg,#e3f2fd,#bbdefb);
+  border-left:6px solid #1976d2;
+}
+
+/* INPUT */
+input{
+  width:100%;
+  padding:10px;
+  margin-top:8px;
+  border-radius:12px;
+  border:1px solid #bbb;
+}
+
+/* BUTTON */
+button{
+  background:linear-gradient(120deg,#1976d2,#42a5f5);
+  color:white;
+  border:none;
+  padding:12px;
+  border-radius:25px;
+  width:100%;
+  font-size:15px;
+  font-weight:bold;
+}
+
+/* TABLE */
+.table-wrap{overflow-x:auto;}
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+th,td{
+  padding:10px;
+  border:1px solid #ddd;
+}
+th{
+  background:#e3f2fd;
+  color:#0d47a1;
+}
+
+/* TESTIMONIAL */
+.testimonial{
+  background:#f1f8ff;
+  border-radius:12px;
+  padding:12px;
+  margin-bottom:10px;
+}
+
+/* FOOTER */
+footer{
+  background:#0d47a1;
+  color:white;
+  text-align:center;
+  padding:18px;
+  font-size:13px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🎓 NICMAR Scholarships 2026–27</h1>
+<p>Clear • Simple • Student-Friendly Information</p>
+</header>
+
+<section>
+
+<div class="card highlight">
+<h2>🌟 Welcome Students</h2>
+<p>
+This independent website helps students understand  
+<b>NICMAR scholarship opportunities</b> in a simple and transparent way.
+</p>
+<p>No confusion • No heavy English • Honest guidance</p>
+</div>
+
+<div class="card">
+<h2>🚀 Scholarship Journey</h2>
+<p>📘 Admission Process</p>
+<p>📝 Academic Evaluation</p>
+<p>🎯 Scholarship Selection</p>
+<p>🎓 Reduced Fees</p>
+<p>🌈 Secure Career Future</p>
+</div>
+
+<div class="card">
+<h2>📊 Scholarship Eligibility Calculator</h2>
+<p>Enter details to check possible eligibility.</p>
+<input id="income" type="number" placeholder="Family Annual Income (₹)">
+<input id="marks" type="number" placeholder="Last Qualification Percentage (%)">
+<button onclick="calculate()">Check Eligibility</button>
+<p id="result" style="margin-top:10px;font-weight:bold;"></p>
+</div>
+
+<div class="card">
+<h2>📈 Scholarship Comparison</h2>
+<div class="table-wrap">
+<table>
+<tr>
+<th>Scholarship Type</th>
+<th>Benefit</th>
+<th>Eligibility</th>
+</tr>
+<tr>
+<td>Exemplary Merit</td>
+<td>100% Fee Waiver</td>
+<td>Top Rank Holders</td>
+</tr>
+<tr>
+<td>Distinguished Merit</td>
+<td>75% Fee Waiver</td>
+<td>Excellent Academic Record</td>
+</tr>
+<tr>
+<td>Meritorious Grant</td>
+<td>25% Fee Support</td>
+<td>Good Academic Standing</td>
+</tr>
+<tr>
+<td>Commendable Grant</td>
+<td>5% Fee Support</td>
+<td>Eligible Students</td>
+</tr>
+<tr>
+<td>EWS Fee Waiver</td>
+<td>Up to 100%</td>
+<td>Low-Income Families</td>
+</tr>
+</table>
+</div>
+</div>
+
+<div class="card">
+<h2>🧑‍🎓 Student Experiences</h2>
+<div class="testimonial">
+<b>Anita (MBA Student)</b><br>
+“This scholarship reduced my family’s financial pressure.”
+</div>
+<div class="testimonial">
+<b>Rahul (Construction Management)</b><br>
+“The information here is very easy to understand.”
+</div>
+</div>
+
+<div class="card highlight">
+<h2>📥 Scholarship Policy PDF</h2>
+<p>Download the complete policy document.</p>
+<a href="policy.pdf" download>
+<button>Download Policy PDF</button>
+</a>
+</div>
+
+</section>
+
+<footer>
+<p>
+This is an independent informational website.<br>
+Not affiliated with NICMAR University.<br><br>
+<b>Created & Managed by:</b><br>
+🌟 S.S.R. Bhukne 🌟
+</p>
+</footer>
+
+<script>
+function calculate(){
+  var income=document.getElementById("income").value;
+  var marks=document.getElementById("marks").value;
+  var msg="";
+
+  if(!income || !marks){
+    msg="Please enter both income and percentage.";
+  }
+  else if(income<=500000 && marks>=80){
+    msg="🎉 You may be eligible for 100% EWS Fee Waiver.";
+  }
+  else if(income<=800000){
+    msg="✅ You may be eligible for partial EWS Fee Waiver.";
+  }
+  else if(marks>=85){
+    msg="⭐ You may qualify for a Merit-Based Scholarship.";
+  }
+  else{
+    msg="📘 Please refer to the policy PDF for details.";
+  }
+
+  document.getElementById("result").innerText=msg;
+}
+</script>
+
+</body>
+</html>
